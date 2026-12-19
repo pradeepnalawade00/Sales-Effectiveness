@@ -48,7 +48,7 @@ This project builds a **leakage-safe Machine Learning classification pipeline** 
 ---
 
 ## Repository Structure
-- `PRCL_0019_Sales_Effectiveness_CORRECTED (1).ipynb` — Complete end-to-end Jupyter Notebook with all executed outputs
+- `PRCL_0019_Sales_Effectiveness.ipynb` — Complete end-to-end Jupyter Notebook with all executed outputs
 - `OUTPUTS.md` — Visual gallery of all 13 generated EDA, diagnostic, evaluation, and interpretability charts
 - `outputs/` — Exported PNG figures referenced in `OUTPUTS.md`
 - `.gitignore` — Excludes `.env`, checkpoints, and cache files
